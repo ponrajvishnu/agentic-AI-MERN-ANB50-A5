@@ -1,0 +1,18 @@
+.recipe-card {
+  position: relative;
+}
+
+.favorite-btn {
+  border: none;
+  background: transparent;
+  color: red;
+  font-size: 22px;
+  cursor: pointer;
+  align-self: center;
+  padding: 5px 10px;
+}
+
+.favorite-btn:hover {
+  transform: scale(1.2);
+  border: none;
+}
