@@ -16,6 +16,7 @@ function Recipes({ favourites, onToggleFavourite }) {
             setParams({ q: search.trim() });
         }
     }
+    //console.log(`Favourite Recipes => ${JSON.stringify(favourites)}`);
 
   return (
     <div className='container my-4'>
